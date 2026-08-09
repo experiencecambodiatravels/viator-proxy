@@ -4,8 +4,8 @@
   "description": "Backend proxy that keeps the Viator API key server-side for a Shopify Dawn theme integration",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js",
-    "dev": "node --watch server.js"
+    "start": "node viator-proxy.js",
+    "dev": "node --watch viator-proxy.js"
   },
   "dependencies": {
     "cors": "^2.8.5",
